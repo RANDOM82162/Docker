@@ -53,3 +53,37 @@
 
 - Elimina imagenes contenedores sin usar
 ```docker system prune```
+
+- Limpia TODO lo que no se esta usando
+```docker ```
+
+# Docker compose
+
+- Levantar servicios definidos en el docker-compose.yml
+```docker compose up -d```
+
+- Detener servicios
+```docker compose down```
+
+git init
+
+git add .
+
+git commit -m "initial"
+
+git branch -M main
+
+git remote add origin https://github.com/RANDOM82162/Docker.git
+
+git push -u origin main
+
+
+
+cd app
+
+docker build -t mi_app:1.0 .
+
+images mi_app
+
+docker images
+
